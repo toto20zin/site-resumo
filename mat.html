@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemática — Análise Combinatória e Probabilidade</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <img width="70" id="logo" src="matematica.jpg" alt="Matemática">
+        <ul>
+            <li><a href="index.html">Voltar</a></li>
+           
+        </ul>
+    </header>
+
+    <main>
+        <div class="resumos">
+            <h2>Análise Combinatória e Probabilidade — Resumo</h2>
+
+            <div class="cols">
+                <div class="col left">
+                    <section>
+                        <h3>Análise Combinatória (noções principais)</h3>
+                        <p>Ferramenta para contar de forma sistemática o número de resultados possíveis em experimentos ou problemas discretos.</p>
+
+                        <h4>Princípio Fundamental da Contagem</h4>
+                        <p>Se um procedimento é formado por duas etapas independentes, com m possibilidades na 1ª etapa e n na 2ª, então existem m × n possibilidades no total.</p>
+
+                        <h4>Permutações</h4>
+                        <p>Permutações de n elementos (ordem importa, sem repetição): número total = <strong>n!</strong> (fatorial de n).</p>
+
+                        <h4>Arranjos</h4>
+                        <p>Arranjos de n elementos tomados k a k (ordem importa):
+                        <br><strong>A(n,k) = n! / (n - k)!</strong></p>
+
+                        <h4>Combinações</h4>
+                        <p>Combinações de n elementos tomados k a k (ordem não importa):
+                        <br><strong>C(n,k) = n! / (k! (n - k)!)</strong>
+                        (também escrito como binomial: <code>\binom{n}{k}</code>).</p>
+
+                        <h4>Exemplo rápido</h4>
+                        <p>Quantas senhas de 3 letras distintas podem ser formadas a partir das letras {A,B,C,D}?</p>
+                        <p>É um arranjo A(4,3) = 4 × 3 × 2 = 24.</p>
+                    </section>
+                </div>
+
+                <div class="col right">
+                    <section>
+                        <h3>Probabilidade (conceitos essenciais)</h3>
+                        <p>Probabilidade mede a chance de um evento ocorrer. Para espaço amostral finito e equiprovável:</p>
+                        <p><strong>P(A) = |A| / |S|</strong>, onde |A| é o número de resultados favoráveis e |S| o total de resultados.</p>
+
+                        <h4>Eventos complementares</h4>
+                        <p>P(Aᶜ) = 1 − P(A).</p>
+
+                        <h4>União e interseção</h4>
+                        <p>P(A ∪ B) = P(A) + P(B) − P(A ∩ B).</p>
+
+                        <h4>Probabilidade condicional</h4>
+                        <p>P(A|B) = P(A ∩ B) / P(B), quando P(B) > 0.</p>
+
+                        <h4>Independência</h4>
+                        <p>A e B são independentes se P(A ∩ B) = P(A)P(B).</p>
+
+                        <h4>Teorema de Bayes</h4>
+                        <p>P(A|B) = P(B|A)P(A) / P(B) (útil para inverter condicionamentos).</p>
+
+                        <h4>Valor Esperado (esperança)</h4>
+                        <p>Se X é uma variável aleatória discreta com valores x_i e probabilidades p_i, então
+                        <br><strong>E[X] = Σ x_i p_i</strong>.</p>
+
+                        <h4>Exemplo resolvido</h4>
+                        <p>Uma urna tem 3 bolas azuis e 2 vermelhas. Retira-se 1 bola ao acaso. Qual a probabilidade de sair uma azul?</p>
+                        <p>P(azul) = 3 / (3 + 2) = 3/5 = 0,6.</p>
+                    </section>
+
+                    <section>
+                        <h3>Dicas rápidas de estudo</h3>
+                        <ul>
+                            <li>Pratique identificando se a ordem importa (arranjo/perm/combinação).</li>
+                            <li>Desenhe o espaço amostral em problemas pequenos para visualizar.</li>
+                            <li>Use árvore de possibilidades para contagens sequenciais.</li>
+                            <li>Revise os conceitos de independente/condicional com exemplos de cartas/moedas/urnas.</li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+
+            <p style="margin-top:16px; text-align:center;"><a href="index.html">← Voltar para a página inicial</a></p>
+        </div>
+    </main>
+</body>
+</html>
